@@ -12,4 +12,4 @@ const WA = "5491100000000";
 // Nombre de tu cuenta de Cloudinary ("Cloud name", se ve en el Dashboard).
 // Con esto, en la planilla alcanza con pegar el link de Cloudinary de cada foto
 // y la página las pide optimizadas (formato y tamaño justos). Puede quedar vacío.
-const CLOUD = "";
+const CLOUD = "xyqslzdh";
